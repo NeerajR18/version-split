@@ -3,7 +3,7 @@ title: "version-split"
 github: "https://github.com/NeerajR18/version-split"
 description: "Split Keyboard with per key RGB lighting, choc v1 switches and a reversible PCB. On board STM32F072CBT6 and USB-C interconnect."
 created_at: "2026-11-06"
-total_time: "3h"
+total_time: "4h 30m"
 ---
 
 # November 6, 2026: Starting Out
@@ -99,3 +99,30 @@ Completed
 ![](https://fabricate.hackclub-assets.com/bd10735d778a6858f7216708cd336153661d9517e3f3085a490722128ae2a47f/image-png/image.png)
 
 **Total time spent: 30m**
+
+# December 5, 2026: Major changes to design
+<!-- fabricate:entry 4790 -->
+
+I made a lot of changes today. I changed many footprints, such as adding a gateron socket reversible and I also changed the LED wiring and footprint.
+
+I was previously using the marbastlib SK-6812 MINI-E footprint, but the symbol and footprint had some different pin numbers and I did not want to use it. So, I used the default KiCad footprint.]
+
+![](https://fabricate.hackclub-assets.com/ed2ec6f38416485cf6803e7c59c1051a9747411b77944e9e0980197ce151fe8f/image-png/image.png)
+
+Making footprints was probably the most annoying part. I had to physically flip everything in my mind so that I could understand how everything works.
+
+The socket footprint took me too long.
+I looked at design of Lily58 and Djinn, both proven keyboards to check how I could configure my socket footprint.
+Both of them had the pin numbers flipped which took me a really long time to understand why it was done.
+
+After looking at a build guide picture, it clicked. Even though the pin numbers are flipped, they are electrically different and the socket was made with same pins so that it can fit mechanically. 
+![](https://fabricate.hackclub-assets.com/2557f9d6ad1c27ae6dd29a6e8bf27ba401cf7d357b1b7b2cf69a841b3034970e/image-png/image.png)
+
+Footprint I ended up with.
+
+Anyways, I laid out the switches again.
+
+Final Look- 
+![](https://fabricate.hackclub-assets.com/e21be750a90297bdf719ba810ac891128cef5a6074ad87724fd1e7b976a8119f/image-png/image.png)
+
+**Total time spent: 1h 30m**
