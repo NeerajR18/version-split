@@ -3,7 +3,7 @@ title: "version-split"
 github: "https://github.com/NeerajR18/version-split"
 description: "Split Keyboard with per key RGB lighting, choc v1 switches and a reversible PCB. On board STM32F072CBT6 and USB-C interconnect."
 created_at: "2026-11-06"
-total_time: "4h 30m"
+total_time: "6h"
 ---
 
 # November 6, 2026: Starting Out
@@ -124,5 +124,35 @@ Anyways, I laid out the switches again.
 
 Final Look- 
 ![](https://fabricate.hackclub-assets.com/e21be750a90297bdf719ba810ac891128cef5a6074ad87724fd1e7b976a8119f/image-png/image.png)
+
+**Total time spent: 1h 30m**
+
+# December 6, 2026: PCB Routing - 1
+<!-- fabricate:entry 4885 -->
+
+I started routing the PCB.
+
+Before routing, I had to put the diodes and LEDs into place, as I had already placed the switches.
+
+This is how the final layout look like (the MCU and connectors are remaining).
+
+![](https://fabricate.hackclub-assets.com/692b2ed5f7a6dad7105299634f2d5896cbfe83fe1c321007087dd05780e8fe1d/image-png/Screenshot%202026-12-06%20141329.png)
+
+After this, I realized that when I was making the matrix, I accidentally made the matrix in such a way that the column numbers were not how I usually keep. This probably happened when I was copy-pasting them. 
+
+I fixed it, then realized while routing that the diodes were also like that. I had to change the schematic again.
+
+After all this, I finally started routing.
+
+Column routing
+![](https://fabricate.hackclub-assets.com/7670c8ce21536a0a11b246926ee61ab565a50edadbf680188bad13ed6b72ec29/image-png/Screenshot%202026-12-06%20144752.png)
+
+Column and row routing 
+![](https://fabricate.hackclub-assets.com/927ccf4957f24ec54eb70862886087c96910d4b782c203cde9ade6080c24c6ed/image-png/Screenshot%202026-12-06%20150143.png)
+
+I then routed the first row of the LEDs. LEDs will take me a long time because I have to connect many pads together for reversibility.
+
+Final look of the PCB as of this journal
+![](https://fabricate.hackclub-assets.com/e251440e4faf988a6d5f5a021ef9d98574749e0fcfac1ad93cf8295fde6fbcc1/image-png/image.png)
 
 **Total time spent: 1h 30m**
