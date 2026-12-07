@@ -3,7 +3,7 @@ title: "version-split"
 github: "https://github.com/NeerajR18/version-split"
 description: "Split Keyboard with per key RGB lighting, choc v1 switches and a reversible PCB. On board STM32F072CBT6 and USB-C interconnect."
 created_at: "2026-11-06"
-total_time: "6h"
+total_time: "6h 48m"
 ---
 
 # November 6, 2026: Starting Out
@@ -156,3 +156,24 @@ Final look of the PCB as of this journal
 ![](https://fabricate.hackclub-assets.com/e251440e4faf988a6d5f5a021ef9d98574749e0fcfac1ad93cf8295fde6fbcc1/image-png/image.png)
 
 **Total time spent: 1h 30m**
+
+# December 7, 2026: Routed the LEDs
+<!-- fabricate:entry 5067 -->
+
+As the title says, I routed the LEDs, except for the final RGB 5V trace. I need to figure out which side I will run it through.
+
+Anyway, I had to connect the LED front pads to the pads on the back to make it reversible first.
+
+![](https://fabricate.hackclub-assets.com/a4ffb23cd64f6c772650f7296b714c4a8f8a9c9b2491b37055c4c49d03704fff/image-png/image.png)
+
+Similarly, I did this for all other LEDs
+![](https://fabricate.hackclub-assets.com/a26467309023bc27e7147ada067a33b200a24ecce63234d5971bfe393ff494a4/image-png/Screenshot%202026-12-07%20220728.png)
+
+After this, I connected the traces of each DIN to DOUT to fully connect the LEDs.
+
+Final Look of the PCB
+![](https://fabricate.hackclub-assets.com/d7cc4688f85f46552deab1e2229a3ae95b3c1b481dec966e139fc4b4f4711837/image-png/image.png)
+
+Capacitors remain, I have to figure their positions too.
+
+**Total time spent: 48m**
